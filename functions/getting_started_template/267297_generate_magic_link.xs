@@ -1,4 +1,4 @@
-// This function generates a magic token with a 60 minute expiration date.
+// Mudança no arquivo xn do xano.
 function "Getting Started Template/generate_magic_link" {
   input {
     email email?
